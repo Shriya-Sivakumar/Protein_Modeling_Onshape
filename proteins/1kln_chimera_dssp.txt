@@ -1,0 +1,595 @@
+VAL /A:324            
+ILE /A:325            
+SER /A:326   > >      
+TYR /A:327   3 4      
+ASP /A:328   3 4      
+ASN /A:329   < 4      
+TYR /A:330     <      
+VAL /A:331 E       p  
+THR /A:332 E       p  
+ILE /A:333            
+LEU /A:334            
+ASP /A:335   > >      
+GLU /A:336 H 3 >      
+GLU /A:337 H 3 >      
+THR /A:338 H < >      
+LEU /A:339 H   X      
+LYS /A:340 H   X      
+ALA /A:341 H   X      
+TRP /A:342 H   X      
+ILE /A:343 H   X      
+ALA /A:344 H   <      
+LYS /A:345 H > <      
+LEU /A:346 G > <      
+GLU /A:347 G 3 <      
+LYS /A:348 G <        
+ALA /A:349   <        
+PRO /A:350            
+VAL /A:351 E       p C
+PHE /A:352 E       p C
+ALA /A:353 E       + C
+PHE /A:354 E       A C
+ALA /A:355 E       A C
+THR /A:356 E       A C
+GLU /A:357 E       A C
+THR /A:358 E       A C
+ASP /A:359            
+SER /A:360            
+LEU /A:361            
+ASP /A:362   > >      
+ASN /A:363   3 4      
+ILE /A:364   3 4      
+SER /A:365   < 4      
+ALA /A:366     <      
+ASN /A:367            
+LEU /A:368 E       A C
+VAL /A:369           C
+GLY /A:370 E       A C
+LEU /A:371 E       A C
+SER /A:372 E       A C
+PHE /A:373 E       A C
+ALA /A:374 E       A C
+ILE /A:375           C
+GLU /A:376 E >     A C
+PRO /A:377   3        
+GLY /A:378   3        
+VAL /A:379 E <     A C
+ALA /A:380 E       A C
+ALA /A:381 E       + C
+TYR /A:382 E       + C
+ILE /A:383 E       A C
+PRO /A:384 E       A C
+VAL /A:385            
+ALA /A:386            
+HIS /A:387            
+ASP /A:388            
+TYR /A:389   >        
+LEU /A:390   3        
+ASP /A:391   3        
+ALA /A:392   <        
+PRO /A:393            
+ASP /A:394            
+GLN /A:395            
+ILE /A:396            
+SER /A:397     >      
+ARG /A:398 H   >      
+GLU /A:399 H   >      
+ARG /A:400 H   >      
+ALA /A:401 H   X      
+LEU /A:402 H   X      
+GLU /A:403 H   <      
+LEU /A:404 H   <      
+LEU /A:405 H > X      
+LYS /A:406 H 3 X      
+PRO /A:407 H 3 4      
+LEU /A:408 H X 4      
+LEU /A:409 H 3 <      
+GLU /A:410   3 <      
+ASP /A:411   X        
+GLU /A:412   3        
+LYS /A:413   3        
+ALA /A:414   <        
+LEU /A:415 E       p C
+LYS /A:416 E       p C
+VAL /A:417 E       p C
+GLY /A:418 E       p C
+GLN /A:419            
+ASN /A:420   > >      
+LEU /A:421 H 3 >      
+LYS /A:422 H 3 >      
+TYR /A:423 H < >      
+ASP /A:424 H   X      
+ARG /A:425 H   X      
+GLY /A:426 H   X      
+ILE /A:427 H > <      
+LEU /A:428 G > < >    
+ALA /A:429 G > < 5    
+ASN /A:430 G < < 5    
+TYR /A:431 G <   5    
+GLY /A:432   <   5    
+ILE /A:433       <    
+GLU /A:434            
+LEU /A:435            
+ARG /A:436            
+GLY /A:437            
+ILE /A:438 E       p C
+ALA /A:439           C
+PHE /A:440 E       p C
+ASP /A:441 E > >   p C
+THR /A:442 H 3 >      
+MET /A:443 H 3 >      
+LEU /A:444 H < >      
+GLU /A:445 H   X      
+SER /A:446 H   X      
+TYR /A:447 H   <      
+ILE /A:448 H   <      
+LEU /A:449 H   <      
+ASN /A:450   > <      
+SER /A:451 G >        
+VAL /A:452 G 3        
+ALA /A:453 G <        
+GLY /A:454   <        
+ARG /A:455            
+HIS /A:456            
+ASP /A:457   > >      
+MET /A:458 H 3 >      
+ASP /A:459 H 3 >      
+SER /A:460 H < >      
+LEU /A:461 H   X >    
+ALA /A:462 H   X >    
+GLU /A:463 H   X 5    
+ARG /A:464 H   < 5    
+TRP /A:465 H   < 5    
+LEU /A:466 H   < <    
+LYS /A:467     < <    
+HIS /A:468            
+LYS /A:469            
+THR /A:470            
+ILE /A:471            
+THR /A:472   > >      
+PHE /A:473 H 3 >      
+GLU /A:474 H 3 >      
+GLU /A:475 H < 4      
+ILE /A:476 H   <      
+ALA /A:477 H   <      
+GLY /A:478     <      
+LYS /A:479            
+GLY /A:480   >        
+LYS /A:481   3        
+ASN /A:482   3        
+GLN /A:483   <        
+LEU /A:484            
+THR /A:485   > >      
+PHE /A:486 G > 4      
+ASN /A:487 G 3 4      
+GLN /A:488 G < 4      
+ILE /A:489   < <      
+ALA /A:490   > >      
+LEU /A:491 H 3 >      
+GLU /A:492 H 3 >      
+GLU /A:493 H < >      
+ALA /A:494 H   X      
+GLY /A:495 H   X >    
+ARG /A:496 H   X 5    
+TYR /A:497 H   X 5    
+ALA /A:498 H   X 5    
+ALA /A:499 H   X 5    
+GLU /A:500 H   X <    
+ASP /A:501 H   X      
+ALA /A:502 H   X      
+ASP /A:503 H   X      
+VAL /A:504 H   X      
+THR /A:505 H   X      
+LEU /A:506 H   X      
+GLN /A:507 H   X      
+LEU /A:508 H   X      
+HIS /A:509 H   X      
+LEU /A:510 H   <      
+LYS /A:511 H   X      
+MET /A:512 H   X      
+TRP /A:513 H   X      
+PRO /A:514 H   >      
+ASP /A:515 H   <      
+LEU /A:516 H > <      
+GLN /A:517 H 3 <      
+LYS /A:518   3 <      
+HIS /A:519   < >      
+LYS /A:520 H   >      
+GLY /A:521 H > >      
+PRO /A:522 H 3 >      
+LEU /A:523 H 3 X      
+ASN /A:524 H < X      
+VAL /A:525 H   X >    
+PHE /A:526 H   < >    
+GLU /A:527 H   < 5    
+ASN /A:528 H   < 5    
+ILE /A:529 I   X 5    
+GLU /A:530 H   > <    
+MET /A:531 H > 4 <    
+PRO /A:532 H 3 >      
+LEU /A:533 H > X      
+VAL /A:534 H < X      
+PRO /A:535 H 3 >      
+VAL /A:536 H < X      
+LEU /A:537 H   X      
+SER /A:538 H   X      
+ARG /A:539 H   X      
+ILE /A:540 H > X      
+GLU /A:541 H 3 <      
+ARG /A:542 H 3 <      
+ASN /A:543 H < <      
+GLY /A:544     <      
+VAL /A:545 E       A  
+LYS /A:546            
+ILE /A:547 E       A  
+ASP /A:548     >      
+PRO /A:549 H   >      
+LYS /A:550 H > >      
+VAL /A:551 H 3 >      
+LEU /A:552 H 3 X      
+HIS /A:553 H < X      
+ASN /A:554 H   X      
+HIS /A:555 H   X      
+SER /A:556 H   X      
+GLU /A:557 H   X      
+GLU /A:558 H   X      
+LEU /A:559 H   X      
+THR /A:560 H   X      
+LEU /A:561 H > X      
+ARG /A:562 H 3 X      
+LEU /A:563 H 3 X      
+ALA /A:564 H < X      
+GLU /A:565 H   X      
+LEU /A:566 H   X      
+GLU /A:567 H   X      
+LYS /A:568 H   X      
+LYS /A:569 H > X      
+ALA /A:570 H 3 <      
+HIS /A:571 H > <      
+GLU /A:572 H < <      
+ILE /A:573   3 <      
+ALA /A:574   <        
+GLY /A:575            
+GLU /A:576            
+GLU /A:577            
+PHE /A:578            
+ASN /A:579            
+LEU /A:580            
+SER /A:581            
+SER /A:582            
+GLN /A:585            
+LEU /A:586   > >      
+GLN /A:587 H 3 >      
+THR /A:588 H 3 >      
+ILE /A:589 H X 4      
+LEU /A:590 G > <      
+PHE /A:591 G > <      
+GLU /A:592 G < X      
+LYS /A:593 G < 4 >    
+GLN /A:594   < 4 5    
+GLY /A:595     4 5    
+ILE /A:596     < 5    
+LYS /A:597       5    
+PRO /A:598       <    
+LEU /A:599            
+LYS /A:600            
+THR /A:609            
+SER /A:610            
+GLU /A:611            
+GLU /A:612            
+VAL /A:613            
+LEU /A:614            
+GLU /A:615            
+GLU /A:616            
+LEU /A:617            
+ALA /A:618            
+LEU /A:619            
+ASP /A:620            
+TYR /A:621            
+PRO /A:622   > >      
+LEU /A:623 H 3 >      
+PRO /A:624 H 3 4      
+LYS /A:625 H X >      
+VAL /A:626 H 3 X      
+ILE /A:627 H 3 X      
+LEU /A:628 H < >      
+GLU /A:629 H   X      
+TYR /A:630 H   X      
+ARG /A:631 H   X      
+GLY /A:632 H   X      
+LEU /A:633 H   X      
+ALA /A:634 H   X      
+LYS /A:635 H   X      
+LEU /A:636 H   X >    
+LYS /A:637 H   < >    
+SER /A:638 H   X >    
+THR /A:639 H   < 5    
+TYR /A:640 I   X 5    
+THR /A:641 I   4 <    
+ASP /A:642 I   X <    
+LYS /A:643 H > > <    
+LEU /A:644 G > <      
+PRO /A:645 G > 4      
+LEU /A:646 G < <      
+MET /A:647 G < <      
+ILE /A:648 E <     A  
+ASN /A:649 E > > > A  
+PRO /A:650   3 4 5    
+LYS /A:651   3 4 5    
+THR /A:652   < 4 5    
+GLY /A:653     < 5    
+ARG /A:654 E     < A  
+VAL /A:655 E       A  
+HIS /A:656            
+THR /A:657            
+SER /A:658 E       A A
+TYR /A:659 E       A A
+HIS /A:660 E       A A
+GLN /A:661            
+ALA /A:662            
+VAL /A:663            
+THR /A:664            
+ALA /A:665            
+THR /A:666            
+GLY /A:667            
+ARG /A:668            
+LEU /A:669            
+SER /A:670 E       A A
+SER /A:671 E       A A
+THR /A:672 E       A A
+ASP /A:673            
+PRO /A:674            
+ASN /A:675   >        
+LEU /A:676 G >        
+GLN /A:677 G 3        
+ASN /A:678 G <        
+ILE /A:679   <        
+PRO /A:680            
+VAL /A:681            
+ARG /A:682            
+ASN /A:683     >      
+GLU /A:684 H   >      
+GLU /A:685 H   >      
+GLY /A:686 H > >      
+ARG /A:687 H 3 <      
+ARG /A:688 H > X      
+ILE /A:689 G X X      
+ARG /A:690 G 3 <      
+GLN /A:691 G < 4      
+ALA /A:692 H < <      
+PHE /A:693 E   <   A  
+ILE /A:694 E       A  
+ALA /A:695            
+PRO /A:696   >        
+GLU /A:697   3        
+ASP /A:698   3        
+TYR /A:699 E <     A D
+VAL /A:700 E       A D
+ILE /A:701 E       A D
+VAL /A:702 E       A D
+SER /A:703 E       A D
+ALA /A:704 E       A D
+ASP /A:705 E       A D
+TYR /A:706 E       A D
+SER /A:707            
+GLN /A:708   > >      
+ILE /A:709 H 3 >      
+GLU /A:710 H 3 >      
+LEU /A:711 H < >      
+ARG /A:712 H   X      
+ILE /A:713 H   X      
+MET /A:714 H > X      
+ALA /A:715 G > X >    
+HIS /A:716 G 3 < 5    
+LEU /A:717 G < < 5    
+SER /A:718 H < < 5    
+ARG /A:719     < 5    
+ASP /A:720     > <    
+LYS /A:721 H   >      
+GLY /A:722 H   >      
+LEU /A:723 H   >      
+LEU /A:724 H   X      
+THR /A:725 H   X      
+ALA /A:726 H   < >    
+PHE /A:727 H > < 5    
+ALA /A:728 H 3 < 5    
+GLU /A:729   3 < 5    
+GLY /A:730   <   5    
+LYS /A:731       <    
+ASP /A:732   > >      
+ILE /A:733 H 3 >      
+HIS /A:734 H 3 >      
+ARG /A:735 H < >      
+ALA /A:736 H   X      
+THR /A:737 H   X      
+ALA /A:738 H   X      
+ALA /A:739 H   < >    
+GLU /A:740 H > < 5    
+VAL /A:741 H 3 < 5    
+PHE /A:742   3 < 5    
+GLY /A:743   <   5    
+LEU /A:744       <    
+PRO /A:745   >        
+LEU /A:746 G >        
+GLU /A:747 G 3        
+THR /A:748 G <        
+VAL /A:749   <        
+THR /A:750   > >      
+SER /A:751 H 3 >      
+GLU /A:752 H 3 >      
+GLN /A:753 H < >      
+ARG /A:754 H   X      
+ARG /A:755 H   X      
+SER /A:756 H   X      
+ALA /A:757 H   X      
+LYS /A:758 H   X      
+ALA /A:759 H   X      
+ILE /A:760 H   X      
+ASN /A:761 H   X      
+PHE /A:762 H   X      
+GLY /A:763 H > < >    
+LEU /A:764 G > < 5    
+ILE /A:765 G 3 < 5    
+TYR /A:766 G < < 5    
+GLY /A:767   <   5    
+MET /A:768       <    
+SER /A:769   >        
+ALA /A:770 G > >      
+PHE /A:771 G 3 >      
+GLY /A:772 G < >      
+LEU /A:773 H X >      
+ALA /A:774 H 3 < >    
+ARG /A:775 H > < 5    
+GLN /A:776 H < < 5    
+LEU /A:777   3 < 5    
+ASN /A:778   <   5    
+ILE /A:779       <    
+PRO /A:780            
+ARG /A:781   > >      
+LYS /A:782 H 3 >      
+GLU /A:783 H 3 >      
+ALA /A:784 H < >      
+GLN /A:785 H   X      
+LYS /A:786 H   X      
+TYR /A:787 H   X      
+MET /A:788 H   X      
+ASP /A:789 H   X      
+LEU /A:790 H   X      
+TYR /A:791 H   X      
+PHE /A:792 H   <      
+GLU /A:793 H   <      
+ARG /A:794 H   <      
+TYR /A:795   > X      
+PRO /A:796 G > >      
+GLY /A:797 G 3 >      
+VAL /A:798 G < >      
+LEU /A:799 H < X      
+GLU /A:800 H   X      
+TYR /A:801 H   X      
+MET /A:802 H   X      
+GLU /A:803 H   X      
+ARG /A:804 H   X      
+THR /A:805 H   X      
+ARG /A:806 H   X      
+ALA /A:807 H   X      
+GLN /A:808 H   X >    
+ALA /A:809 H   X 5    
+LYS /A:810 H   < 5    
+GLU /A:811 H   < 5    
+GLN /A:812 H   < 5    
+GLY /A:813     < <    
+TYR /A:814 E       A B
+VAL /A:815 E       A B
+GLU /A:816 E       A B
+THR /A:817   >        
+LEU /A:818   3        
+ASP /A:819   3        
+GLY /A:820   <        
+ARG /A:821            
+ARG /A:822 E       A B
+LEU /A:823 E       A B
+TYR /A:824 E       A B
+LEU /A:825   >        
+PRO /A:826   3        
+ASP /A:827   >        
+ILE /A:828   <        
+LYS /A:829   3        
+SER /A:830   X        
+SER /A:831   3        
+ASN /A:832   3        
+GLY /A:833   <        
+ALA /A:834   >        
+ARG /A:835   3        
+ARG /A:836   > >      
+ALA /A:837 H < >      
+ALA /A:838 H 3 >      
+ALA /A:839 H < >      
+GLU /A:840 H   X      
+ARG /A:841 H > X      
+ALA /A:842 H 3 X      
+ALA /A:843 H 3 <      
+ILE /A:844 H < X      
+ASN /A:845 H > X      
+ALA /A:846 H 3 X      
+PRO /A:847 H 3 >      
+MET /A:848 H < X      
+GLN /A:849 H   X      
+GLY /A:850 H   X      
+THR /A:851 H   X      
+ALA /A:852 H   X      
+ALA /A:853 H   X      
+ASP /A:854 H   X      
+ILE /A:855 H   X      
+ILE /A:856 H   X      
+LYS /A:857 H   X      
+ARG /A:858 H   X      
+ALA /A:859 H   X      
+MET /A:860 H   X      
+ILE /A:861 H   X      
+ALA /A:862 H   X      
+VAL /A:863 H   X      
+ASP /A:864 H   X      
+ALA /A:865 H   X      
+TRP /A:866 H   X >    
+LEU /A:867 H   X 5    
+GLN /A:868 H   < 5    
+ALA /A:869 H   < 5    
+GLU /A:870 H   < 5    
+GLN /A:871     < <    
+PRO /A:872            
+ARG /A:873            
+VAL /A:874 E       A D
+ARG /A:875 E       A D
+MET /A:876 E       A D
+ILE /A:877           D
+MET /A:878 E       A D
+GLN /A:879 E       A D
+VAL /A:880 E >     A D
+HIS /A:881   3        
+ASP /A:882   3        
+GLU /A:883 E <     A D
+LEU /A:884 E       A D
+VAL /A:885 E       A D
+PHE /A:886 E       A D
+GLU /A:887 E       A D
+VAL /A:888 E       A D
+HIS /A:889 E > >   A D
+LYS /A:890 G > 4      
+ASP /A:891 G 3 4      
+ASP /A:892 G X >      
+VAL /A:893 H < X      
+ASP /A:894 H 3 >      
+ALA /A:895 H < >      
+VAL /A:896 H   X      
+ALA /A:897 H   X      
+LYS /A:898 H   X      
+GLN /A:899 H   X      
+ILE /A:900 H   X      
+HIS /A:901 H   X      
+GLN /A:902 H   <      
+LEU /A:903 H > X      
+MET /A:904 H 3 <      
+GLU /A:905   3 <      
+ASN /A:906   < 4      
+CYS /A:907     <      
+THR /A:908            
+ARG /A:909   >        
+LEU /A:910   3        
+ASP /A:911   3        
+VAL /A:912   <        
+PRO /A:913            
+LEU /A:914            
+LEU /A:915            
+VAL /A:916 E       A D
+GLU /A:917 E       A D
+VAL /A:918 E       A D
+GLY /A:919 E       A D
+SER /A:920 E       A D
+GLY /A:921 E       A D
+GLU /A:922            
+ASN /A:923 E   >   A  
+TRP /A:924 H   >      
+ASP /A:925 H > 4      
+GLN /A:926 H 3 4      
+ALA /A:927 H 3 <      
+HIS /A:928   < <  

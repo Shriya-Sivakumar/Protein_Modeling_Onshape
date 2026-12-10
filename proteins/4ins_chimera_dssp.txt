@@ -1,0 +1,102 @@
+GLY /A:1     >      
+ILE /A:2 H   >      
+VAL /A:3 H   >      
+GLU /A:4 H   > >    
+GLN /A:5 H   X 5    
+CYS /A:6 H   < 5    
+CYS /A:7 H   < 5    
+THR /A:8 H   < 5    
+SER /A:9     < <    
+ILE /A:10            
+CYS /A:11 E       A  
+SER /A:12     >      
+LEU /A:13 H   >      
+TYR /A:14 H   4      
+GLN /A:15 H > 4      
+LEU /A:16 G > <      
+GLU /A:17 G > <      
+ASN /A:18 G <        
+TYR /A:19 G <        
+CYS /A:20 E <     A  
+ASN /A:21            
+PHE /B:1            
+VAL /B:2            
+ASN /B:3            
+GLN /B:4 E       A  
+HIS /B:5            
+LEU /B:6            
+CYS /B:7   >        
+GLY /B:8 G > >      
+SER /B:9 G 3 >      
+HIS /B:10 G < >      
+LEU /B:11 H < >      
+VAL /B:12 H   X      
+GLU /B:13 H   X      
+ALA /B:14 H   X      
+LEU /B:15 H   X      
+TYR /B:16 H   X      
+LEU /B:17 H   <      
+VAL /B:18 H   <      
+CYS /B:19 H > <      
+GLY /B:20 G > <      
+GLU /B:21 G 3        
+ARG /B:22 G <        
+GLY /B:23   <        
+PHE /B:24 E       A A
+PHE /B:25 E       A A
+TYR /B:26 E       A A
+THR /B:27            
+PRO /B:28            
+LYS /B:29            
+ALA /B:30            
+GLY /C:1     >      
+ILE /C:2 H   >      
+VAL /C:3 H   > >    
+GLU /C:4 H   4 >    
+GLN /C:5 H   < 5    
+CYS /C:6 H   < 5    
+CYS /C:7 I   < 5    
+THR /C:8 I     <    
+SER /C:9       <    
+ILE /C:10            
+CYS /C:11 E       A  
+SER /C:12     >      
+LEU /C:13 H   >      
+TYR /C:14 H   4      
+GLN /C:15 H > 4      
+LEU /C:16 G > <      
+GLU /C:17 G > <      
+ASN /C:18 G <        
+TYR /C:19 G <        
+CYS /C:20 E <     A  
+ASN /C:21            
+PHE /D:1            
+VAL /D:2            
+ASN /D:3            
+GLN /D:4 E       A  
+HIS /D:5            
+LEU /D:6            
+CYS /D:7   >        
+GLY /D:8 G > >      
+SER /D:9 G 3 >      
+HIS /D:10 G < >      
+LEU /D:11 H < >      
+VAL /D:12 H   X      
+GLU /D:13 H   X      
+ALA /D:14 H   X      
+LEU /D:15 H   X      
+TYR /D:16 H   X      
+LEU /D:17 H   <      
+VAL /D:18 H   <      
+CYS /D:19 H > <      
+GLY /D:20 G > <      
+GLU /D:21 G 3        
+ARG /D:22 G <        
+GLY /D:23   <        
+PHE /D:24 E       A A
+PHE /D:25 E       A A
+TYR /D:26 E       A A
+THR /D:27   >        
+PRO /D:28   3        
+LYS /D:29   3        
+ALA /D:30   <  

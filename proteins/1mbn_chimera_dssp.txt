@@ -1,0 +1,153 @@
+VAL /A:1            
+LEU /A:2            
+SER /A:3     >      
+GLU /A:4 H   >      
+GLY /A:5 H   >      
+GLU /A:6 H   >      
+TRP /A:7 H   X      
+GLN /A:8 H   X      
+LEU /A:9 H   X      
+VAL /A:10 H   X      
+LEU /A:11 H   X      
+HIS /A:12 H   X      
+VAL /A:13 H   X      
+TRP /A:14 H   X      
+ALA /A:15 H   <      
+LYS /A:16 H > <      
+VAL /A:17 G > <      
+GLU /A:18 G 3 <      
+ALA /A:19 G <        
+ASP /A:20   < >      
+VAL /A:21 H   >      
+ALA /A:22 H   >      
+GLY /A:23 H   >      
+HIS /A:24 H   X      
+GLY /A:25 H   X      
+GLN /A:26 H   X      
+ASP /A:27 H   X      
+ILE /A:28 H   X      
+LEU /A:29 H   X      
+ILE /A:30 H   X      
+ARG /A:31 H   X      
+LEU /A:32 H   X      
+PHE /A:33 H   <      
+LYS /A:34 H   <      
+SER /A:35 H   <      
+HIS /A:36   > X      
+PRO /A:37 G > >      
+GLU /A:38 G 3 >      
+THR /A:39 G < 4      
+LEU /A:40 H X <      
+GLU /A:41 H 3 <      
+LYS /A:42   3 <      
+PHE /A:43   X >      
+ASP /A:44 H 3 >      
+ARG /A:45 H 3 4      
+PHE /A:46 H X 4      
+LYS /A:47 H 3 <      
+HIS /A:48   3 <      
+LEU /A:49   <        
+LYS /A:50            
+THR /A:51     >      
+GLU /A:52 H   >      
+ALA /A:53 H   >      
+GLU /A:54 H   >      
+MET /A:55 H   <      
+LYS /A:56 H   <      
+ALA /A:57 H   <      
+SER /A:58     X      
+GLU /A:59 H   >      
+ASP /A:60 H   >      
+LEU /A:61 H   >      
+LYS /A:62 H > X      
+LYS /A:63 H 3 X      
+HIS /A:64 H 3 X      
+GLY /A:65 H < X      
+VAL /A:66 H   X      
+THR /A:67 H   X      
+VAL /A:68 H   X      
+LEU /A:69 H   X      
+THR /A:70 H   X      
+ALA /A:71 H   X      
+LEU /A:72 H   X      
+GLY /A:73 H   X      
+ALA /A:74 H   <      
+ILE /A:75 H > < >    
+LEU /A:76 G > < 5    
+LYS /A:77 G 3 < 5    
+LYS /A:78 G X   5    
+LYS /A:79   <   5    
+GLY /A:80   3   <    
+HIS /A:81   <        
+HIS /A:82   > >      
+GLU /A:83 H 3 >      
+ALA /A:84 H 3 4      
+GLU /A:85 H < >      
+LEU /A:86 H   X      
+LYS /A:87 H   X      
+PRO /A:88 H   >      
+LEU /A:89 H   X      
+ALA /A:90 H   X      
+GLN /A:91 H   X      
+SER /A:92 H   X >    
+HIS /A:93 H   < >    
+ALA /A:94 H   < 5    
+THR /A:95 H   < 5    
+LYS /A:96 I   < 5    
+HIS /A:97 I     <    
+LYS /A:98       <    
+ILE /A:99            
+PRO /A:100   > >      
+ILE /A:101 H 3 >      
+LYS /A:102 H 3 >      
+TYR /A:103 H < >      
+LEU /A:104 H   X      
+GLU /A:105 H   X      
+PHE /A:106 H > X      
+ILE /A:107 H 3 X      
+SER /A:108 H 3 X      
+GLU /A:109 H X X      
+ALA /A:110 H 3 X      
+ILE /A:111 H 3 X      
+ILE /A:112 H < X      
+HIS /A:113 H   X      
+VAL /A:114 H   X      
+LEU /A:115 H   X      
+HIS /A:116 H > <      
+SER /A:117 H 3 <      
+ARG /A:118 H 3 <      
+HIS /A:119   < X      
+PRO /A:120     4      
+GLY /A:121   > 4      
+ASP /A:122   3 4      
+PHE /A:123   3 <      
+GLY /A:124   < >      
+ALA /A:125 H   >      
+ASP /A:126 H   >      
+ALA /A:127 H   >      
+GLN /A:128 H   X      
+GLY /A:129 H   X      
+ALA /A:130 H   X      
+MET /A:131 H   X      
+ASN /A:132 H   X      
+LYS /A:133 H   X      
+ALA /A:134 H   X      
+LEU /A:135 H   X      
+GLU /A:136 H   X      
+LEU /A:137 H   X      
+PHE /A:138 H   X      
+ARG /A:139 H   X      
+LYS /A:140 H   X      
+ASP /A:141 H   X      
+ILE /A:142 H   X      
+ALA /A:143 H   X      
+ALA /A:144 H   X      
+LYS /A:145 H   X      
+TYR /A:146 H   X >    
+LYS /A:147 H > < 5    
+GLU /A:148 H 3 < 5    
+LEU /A:149 H 3 < 5    
+GLY /A:150   < < 5    
+TYR /A:151       <    
+GLN /A:152            
+GLY /A:153            

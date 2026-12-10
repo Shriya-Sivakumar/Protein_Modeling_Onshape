@@ -1,0 +1,296 @@
+GLN /A:494            
+THR /A:495 E       A B
+GLU /A:496 E       A B
+THR /A:497 E       A B
+TYR /A:498 E       A B
+ILE /A:499 E       A B
+THR /A:500 E       A B
+GLN /A:501 E       A B
+ILE /A:502 E       A B
+ASN /A:503   >        
+PRO /A:504   3        
+GLU /A:505   3        
+GLY /A:506   <        
+LYS /A:507            
+GLU /A:508            
+MET /A:509 E       A  
+TYR /A:510 E       A  
+PHE /A:511            
+ALA /A:512   >        
+SER /A:513   3        
+GLY /A:514   3        
+LEU /A:515   <        
+GLY /A:516            
+ASN /A:517            
+LEU /A:518            
+TYR /A:519 E       A A
+THR /A:520 E       A A
+ILE /A:521 E       A A
+ILE /A:522 E       A A
+GLY /A:523 E       A A
+SER /A:524            
+ASP /A:525            
+GLY /A:526            
+SER /A:530            
+PRO /A:531            
+VAL /A:532            
+ASN /A:533            
+LEU /A:534   >        
+LEU /A:535   3        
+ASN /A:536   3        
+ALA /A:537   <        
+GLU /A:538 E       A B
+VAL /A:539 E       A B
+LYS /A:540 E       A B
+ILE /A:541 E       A B
+LEU /A:542 E       A B
+LYS /A:543 E       A B
+THR /A:544 E       A B
+ASN /A:545 E >     A B
+SER /A:546 G >        
+LYS /A:547 G 3        
+ASN /A:548 G <        
+LEU /A:549   <        
+THR /A:550            
+ASN /A:556   >        
+TYR /A:557   3        
+ASP /A:558   3        
+SER /A:559   X        
+PRO /A:560   3        
+GLU /A:561   3        
+PHE /A:562   <        
+GLU /A:563 E       A  
+ASP /A:564 E       A  
+VAL /A:565     > >    
+THR /A:566 H   > 5    
+SER /A:567 H   4 5    
+GLN /A:568 H   4 5    
+TYR /A:569 H   < 5    
+SER /A:570     < <    
+TYR /A:571            
+THR /A:572 E       A  
+ASN /A:573 E       A  
+ASP /A:574            
+GLY /A:575            
+SER /A:576            
+LYS /A:577 E       A A
+ILE /A:578 E       A A
+THR /A:579 E       A A
+ILE /A:580 E       A A
+ASP /A:581 E       A A
+TRP /A:582            
+LYS /A:583            
+THR /A:584            
+ASN /A:585            
+SER /A:586 E       A  
+ILE /A:587 E       A  
+SER /A:588   >        
+SER /A:589   3        
+THR /A:590   3        
+THR /A:591 E <     A B
+SER /A:592 E       A B
+TYR /A:593 E       A B
+VAL /A:594 E       A B
+VAL /A:595 E       A B
+LEU /A:596 E       A B
+VAL /A:597 E       A B
+LYS /A:598 E       A B
+ILE /A:599 E       A B
+PRO /A:600 E       A B
+LYS /A:601            
+GLN /A:602            
+SER /A:603            
+GLY /A:604 E       A D
+VAL /A:605 E       A D
+LEU /A:606 E       A D
+TYR /A:607 E       A D
+SER /A:608 E       A D
+THR /A:609 E       A D
+VAL /A:610 E       A D
+SER /A:611 E       A D
+ASP /A:612   >        
+ILE /A:613   3        
+ASN /A:614   3        
+GLN /A:615   <        
+THR /A:616            
+TYR /A:617            
+GLY /A:618 E       A D
+SER /A:619 E       A D
+LYS /A:620 E       A D
+TYR /A:621 E       A D
+SER /A:622 E       A D
+TYR /A:623 E       A D
+GLY /A:624 E       A D
+HIS /A:625 E       A D
+THR /A:626 E       A D
+ASN /A:627 E       A D
+ILE /A:628           D
+SER /A:629 E       A D
+GLY /A:630            
+ASP /A:631            
+SER /A:632            
+ASP /A:633            
+ALA /A:634            
+ASN /A:635            
+ALA /A:636 E       A C
+GLU /A:637 E       A C
+ILE /A:638 E       A C
+LYS /A:639 E       A C
+LEU /A:640 E       A C
+LEU /A:641 E       A C
+SER /A:642            
+ARG /B:493            
+GLN /B:494            
+THR /B:495 E       A C
+GLU /B:496 E       A C
+THR /B:497 E       A C
+TYR /B:498 E       A C
+ILE /B:499 E       A C
+THR /B:500 E       A C
+GLN /B:501 E       A C
+ILE /B:502 E       A C
+ASN /B:503   >        
+PRO /B:504   3        
+GLU /B:505   3        
+GLY /B:506   <        
+LYS /B:507            
+GLU /B:508            
+MET /B:509 E       A  
+TYR /B:510 E       A  
+PHE /B:511            
+ALA /B:512   >        
+SER /B:513   3        
+GLY /B:514   3        
+LEU /B:515   <        
+GLY /B:516            
+ASN /B:517            
+LEU /B:518            
+TYR /B:519 E       A D
+THR /B:520 E       A D
+ILE /B:521 E       A D
+ILE /B:522 E       A D
+GLY /B:523 E       A D
+SER /B:524 E       A D
+ASP /B:525            
+GLY /B:526            
+SER /B:530            
+PRO /B:531            
+VAL /B:532            
+ASN /B:533            
+LEU /B:534   >        
+LEU /B:535   3        
+ASN /B:536   3        
+ALA /B:537   <        
+GLU /B:538 E       A C
+VAL /B:539 E       A C
+LYS /B:540 E       A C
+ILE /B:541 E       A C
+LEU /B:542 E       A C
+LYS /B:543 E       A C
+THR /B:544 E       A C
+ASN /B:545   >        
+SER /B:546 G >        
+LYS /B:547 G 3        
+ASN /B:548 G <        
+LEU /B:549   <        
+THR /B:550            
+ASP /B:551            
+SER /B:552            
+MET /B:553            
+ASP /B:554            
+GLN /B:555            
+ASN /B:556   >        
+TYR /B:557   3        
+ASP /B:558   3        
+SER /B:559   X        
+PRO /B:560   3        
+GLU /B:561   3        
+PHE /B:562   <        
+GLU /B:563 E       A  
+ASP /B:564 E       A  
+VAL /B:565     >      
+THR /B:566 H   >      
+SER /B:567 H   4      
+GLN /B:568 H   4      
+TYR /B:569 H   <      
+SER /B:570     <      
+TYR /B:571            
+THR /B:572 E       A  
+ASN /B:573 E       A  
+ASP /B:574            
+GLY /B:575            
+SER /B:576            
+LYS /B:577 E       A D
+ILE /B:578 E       A D
+THR /B:579 E       A D
+ILE /B:580 E       A D
+ASP /B:581 E       A D
+TRP /B:582            
+LYS /B:583            
+THR /B:584            
+ASN /B:585            
+SER /B:586 E       A  
+ILE /B:587 E       A  
+SER /B:588   >        
+SER /B:589   3        
+THR /B:590   3        
+THR /B:591   <        
+SER /B:592 E       A C
+TYR /B:593 E       A C
+VAL /B:594 E       A C
+VAL /B:595 E       A C
+LEU /B:596 E       A C
+VAL /B:597 E       A C
+LYS /B:598 E       A C
+ILE /B:599 E       A C
+PRO /B:600 E       A C
+LYS /B:601            
+GLN /B:602            
+SER /B:603            
+GLY /B:604 E       A D
+VAL /B:605 E       A D
+LEU /B:606 E       A D
+TYR /B:607 E       A D
+SER /B:608 E       A D
+THR /B:609 E       A D
+VAL /B:610 E       A D
+SER /B:611 E       A D
+ASP /B:612   >        
+ILE /B:613   3        
+ASN /B:614   3        
+GLN /B:615   <        
+THR /B:616            
+TYR /B:617            
+GLY /B:618 E       A D
+SER /B:619 E       A D
+LYS /B:620 E       A D
+TYR /B:621 E       A D
+SER /B:622 E       A D
+TYR /B:623 E       A D
+GLY /B:624 E       A D
+HIS /B:625 E       A D
+THR /B:626 E       A D
+ASN /B:627 E       A D
+ILE /B:628            
+SER /B:629            
+GLY /B:630            
+ASP /B:631            
+SER /B:632            
+ASP /B:633   > >      
+ALA /B:634 G > 4      
+ASN /B:635 G > 4      
+ALA /B:636 G < 4      
+GLU /B:637 G < <      
+ILE /B:638   <        
+LYS /B:639            
+LEU /B:640            
+LEU /B:641 E       A B
+SER /B:642 E       A B
+LEU /B:643 E       A B
+GLU /B:644 E       A B
+HIS /B:645 E       A B
+HIS /B:646            
+HIS /B:647            
+HIS /B:648            
+HIS /B:649            
+HIS /B:650            

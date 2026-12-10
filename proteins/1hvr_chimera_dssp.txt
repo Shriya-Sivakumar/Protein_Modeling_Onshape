@@ -1,0 +1,198 @@
+PRO /A:1            
+GLN /A:2 E       A C
+VAL /A:3 E       A C
+THR /A:4 E       A C
+LEU /A:5            
+TRP /A:6            
+GLN /A:7            
+ARG /A:8            
+PRO /A:9            
+LEU /A:10 E       A B
+VAL /A:11 E       A B
+THR /A:12 E       A B
+ILE /A:13 E       A B
+LYS /A:14 E       A B
+ILE /A:15 E >     A B
+GLY /A:16   3        
+GLY /A:17   3        
+GLN /A:18 E <     A B
+LEU /A:19 E       A B
+LYS /A:20 E       A B
+GLU /A:21 E       A B
+ALA /A:22 E       A B
+LEU /A:23 E       + B
+LEU /A:24 E       p  
+ASP /A:25   >        
+THR /A:26   3        
+GLY /A:27   3        
+ALA /A:28   <        
+ASP /A:29            
+ASP /A:30            
+THR /A:31 E       p A
+VAL /A:32 E       + A
+LEU /A:33 E       p A
+GLU /A:34 E       p A
+GLU /A:35            
+MET /A:36            
+SER /A:37            
+LEU /A:38            
+PRO /A:39            
+GLY /A:40            
+ARG /A:41            
+TRP /A:42            
+LYS /A:43 E       A A
+PRO /A:44 E       A A
+LYS /A:45 E       A A
+MET /A:46 E       A A
+ILE /A:47 E       A A
+GLY /A:48 E       A A
+GLY /A:49 E >     A A
+ILE /A:50   3        
+GLY /A:51   3        
+GLY /A:52 E <     A A
+PHE /A:53 E       A A
+ILE /A:54 E       A A
+LYS /A:55 E       A A
+VAL /A:56 E       A A
+ARG /A:57 E       A A
+GLN /A:58 E       A A
+TYR /A:59 E       A A
+ASP /A:60            
+GLN /A:61            
+ILE /A:62 E       A B
+LEU /A:63 E       A B
+ILE /A:64 E       A B
+GLU /A:65 E       A B
+ILE /A:66 E >     A B
+CSO /A:67   3        
+GLY /A:68   3        
+HIS /A:69 E <     A B
+LYS /A:70 E       A B
+ALA /A:71 E       A B
+ILE /A:72 E       A B
+GLY /A:73 E       A B
+THR /A:74            
+VAL /A:75 E       + A
+LEU /A:76 E       + A
+VAL /A:77 E       + A
+GLY /A:78 E       p A
+PRO /A:79            
+THR /A:80            
+PRO /A:81            
+VAL /A:82            
+ASN /A:83            
+ILE /A:84 E       +  
+ILE /A:85 E       p  
+GLY /A:86   > >      
+ARG /A:87 H 3 >      
+ASN /A:88 H 3 4      
+LEU /A:89 H < >      
+LEU /A:90 H   < >    
+THR /A:91   > < 5    
+GLN /A:92   3 4 5    
+ILE /A:93   3 < 5    
+GLY /A:94   <   5    
+ALA /A:95       <    
+THR /A:96 E       A C
+LEU /A:97 E     > A C
+ASN /A:98 E     5 A C
+PHE /A:99       5    
+PRO /B:1       5    
+GLN /B:2       5    
+VAL /B:3 E     < A  
+THR /B:4            
+LEU /B:5            
+TRP /B:6            
+GLN /B:7            
+ARG /B:8            
+PRO /B:9            
+LEU /B:10 E       A E
+VAL /B:11 E       A E
+THR /B:12 E       A E
+ILE /B:13 E       A E
+LYS /B:14 E       A E
+ILE /B:15 E >     A E
+GLY /B:16   3        
+GLY /B:17   3        
+GLN /B:18 E <     A E
+LEU /B:19 E       A E
+LYS /B:20 E       A E
+GLU /B:21 E       A E
+ALA /B:22 E       A E
+LEU /B:23 E       + E
+LEU /B:24 E       p  
+ASP /B:25   >        
+THR /B:26   3        
+GLY /B:27   3        
+ALA /B:28   <        
+ASP /B:29            
+ASP /B:30            
+THR /B:31            
+VAL /B:32 E       + D
+LEU /B:33 E       p D
+GLU /B:34 E       p D
+GLU /B:35            
+MET /B:36            
+SER /B:37            
+LEU /B:38            
+PRO /B:39            
+GLY /B:40            
+ARG /B:41            
+TRP /B:42            
+LYS /B:43 E       A D
+PRO /B:44 E       A D
+LYS /B:45 E       A D
+MET /B:46 E       A D
+ILE /B:47 E       A D
+GLY /B:48 E       A D
+GLY /B:49 E >     A D
+ILE /B:50   3        
+GLY /B:51   3        
+GLY /B:52 E <     A D
+PHE /B:53 E       A D
+ILE /B:54 E       A D
+LYS /B:55 E       A D
+VAL /B:56 E       A D
+ARG /B:57 E       A D
+GLN /B:58 E       A D
+TYR /B:59 E       A D
+ASP /B:60            
+GLN /B:61            
+ILE /B:62 E       A E
+LEU /B:63 E       A E
+ILE /B:64 E       A E
+GLU /B:65 E       A E
+ILE /B:66 E >     A E
+CSO /B:67   3        
+GLY /B:68   3        
+HIS /B:69 E <     A E
+LYS /B:70 E       A E
+ALA /B:71 E       A E
+ILE /B:72 E       A E
+GLY /B:73 E       A E
+THR /B:74            
+VAL /B:75 E       A D
+LEU /B:76 E       + D
+VAL /B:77 E       + D
+GLY /B:78 E       p D
+PRO /B:79            
+THR /B:80            
+PRO /B:81            
+VAL /B:82            
+ASN /B:83            
+ILE /B:84 E       +  
+ILE /B:85 E       p  
+GLY /B:86   > >      
+ARG /B:87 H 3 >      
+ASN /B:88 H 3 4      
+LEU /B:89 H X >      
+LEU /B:90 H 3 < >    
+THR /B:91   > < 5    
+GLN /B:92   < 4 5    
+ILE /B:93   3 < 5    
+GLY /B:94   <   5    
+ALA /B:95       <    
+THR /B:96 E       A C
+LEU /B:97 E       A C
+ASN /B:98 E       A C
+PHE /B:99      
